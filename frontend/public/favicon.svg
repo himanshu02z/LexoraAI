@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <rect width="40" height="40" rx="11" fill="#0F1526"/>
+  <path d="M13 11.5h5v14h9.5v4.5H13V11.5z" fill="url(#lexoraGrad)"/>
+  <path d="M26.5 9.5l1.1 2.9 2.9 1.1-2.9 1.1-1.1 2.9-1.1-2.9-2.9-1.1 2.9-1.1 1.1-2.9z" fill="#C4B5FD"/>
+  <defs>
+    <linearGradient id="lexoraGrad" x1="13" y1="11.5" x2="27.5" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+</svg>
